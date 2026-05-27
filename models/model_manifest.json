@@ -1,0 +1,29 @@
+{
+    "schema_version": "1",
+    "open_source": true,
+    "model_name": "poker44-gen18_1",
+    "model_version": "18.1",
+    "framework": "pytorch-torchscript",
+    "license": "MIT",
+    "repo_url": "https://github.com/tomkaba/poker44-miner-gen18_1",
+    "repo_commit": "02c50630e240f06b5a873d7d90bda4d98243aa0c",
+    "inference_mode": "local",
+    "training_data_statement": "Uses the gen18_tens1_0_207742 TorchScript artifact with decision threshold set to 0.207742.",
+    "data_attestation": "This miner does not train on validator-private human data.",
+    "private_data_attestation": "This miner does not train on validator-private human data.",
+    "implementation_files": [
+        "weights/gen18_tens1_0_207742.ts",
+        "neurons/miner.py",
+        "start_miner.sh",
+        "poker44/__init__.py",
+        "poker44/base/miner.py",
+        "poker44/base/neuron.py",
+        "poker44/miner_heuristics.py",
+        "poker44/utils/config.py",
+        "poker44/utils/misc.py",
+        "poker44/utils/model_manifest.py",
+        "poker44/validator/synapse.py"
+    ],
+    "implementation_sha256": "45d0d821102c51ff458c486524af8030961306387c7185328fe0cdad5271ca4f",
+    "notes": "Gen18_1 TorchScript neural network scorer using the gen18_tens1_0_207742 artifact with decision threshold 0.207742."
+}
